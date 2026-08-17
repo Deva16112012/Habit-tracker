@@ -1,0 +1,1 @@
+Keep your previously downloaded habit_haven_app.zip as the frozen v0.1 baseline. This folder is the separate v0.2 build.
