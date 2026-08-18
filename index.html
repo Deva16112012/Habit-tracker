@@ -1,1 +1,40 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#7564a8"><title>Habit Haven</title><link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css"></head><body><aside><div class="brand">⌁ <span><b>Habit Haven</b><small>quiet progress space</small></span></div><nav><button data-v="today">⌂ Today</button><button data-v="groups">◈ Groups</button><button data-v="progress">◔ Progress</button><button data-v="themes">✦ Themes</button><button data-v="profile">○ Profile</button></nav><button id="add">＋ Add habit</button></aside><header><button id="menu">☰</button><b>Habit Haven</b><button id="madd">＋</button></header><main id="app"></main><div id="modal"></div><div id="toast"></div><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#111318">
+<meta name="description" content="Habit Haven — a quiet, checklist-first habit tracker.">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Habit Haven</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">HABIT HAVEN</div>
+    <nav id="desktopNav"></nav>
+    <div class="sidebar-bottom"><button class="nav-btn" data-page="settings">⚙ Settings</button></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button id="menuBtn" class="icon-btn" aria-label="Open navigation">☰</button>
+      <div>
+        <div id="pageKicker" class="kicker">TODAY</div>
+        <h1 id="pageTitle">Today</h1>
+      </div>
+      <div class="top-actions"><button id="quickAdd" class="primary small">＋ Add habit</button></div>
+    </header>
+    <section id="page" class="page"></section>
+  </main>
+</div>
+
+<div id="mobileNav" class="mobile-nav"></div>
+<div id="drawer" class="drawer"><div class="drawer-inner"><button id="closeDrawer" class="icon-btn">×</button><div id="drawerNav"></div></div></div>
+<div id="modalRoot"></div>
+<div id="toast" class="toast"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

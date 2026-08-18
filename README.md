@@ -1,4 +1,18 @@
-# Habit Haven v0.3
-Quiet personal habit tracker with user-created habits, real measurable goals, cadence support, automatic stats, group dashboards, week/month/year/all-time archive, Top 10, heatmap, monthly reflection, themes, archive/restore, JSON backup and PWA files.
+# Habit Haven
 
-GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root).
+A personal, responsive checklist-first habit tracker.
+
+## Principles
+- No predefined habits.
+- Checklist completion only: no minutes/count tracking.
+- Daily, specific-day, X-times-per-week, and monthly cadence.
+- Groups, progress graphs, streaks, calendar history.
+- Monthly reflections appear after a month ends and are archived in Settings.
+- Archived habits keep their history.
+- Optional accent/background personalization.
+- Responsive on phone, tablet, and desktop.
+- Local-first data with JSON backup/import.
+- PWA service worker included.
+
+## GitHub Pages
+Upload all files to the repository root and set GitHub Pages to deploy from the branch/folder you use. For a static site, no build command is needed.

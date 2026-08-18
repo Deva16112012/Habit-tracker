@@ -1,1 +1,10 @@
-{"name":"Habit Haven","short_name":"Habit Haven","start_url":"./","display":"standalone","background_color":"#f5f3f7","theme_color":"#7564a8"}
+{
+  "name":"Habit Haven",
+  "short_name":"Habit Haven",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#f5f6f8",
+  "theme_color":"#111318",
+  "description":"A quiet, checklist-first habit tracker.",
+  "icons":[]
+}
