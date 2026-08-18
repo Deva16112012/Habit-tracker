@@ -1,9 +1,1 @@
-{
-  "name":"Habit Haven",
-  "short_name":"Habit Haven",
-  "start_url":"./index.html",
-  "display":"standalone",
-  "background_color":"#111018",
-  "theme_color":"#a78bfa",
-  "description":"A personal habit tracker and long-term progress archive."
-}
+{"name":"Habit Haven","short_name":"Habit Haven","start_url":"./","display":"standalone","background_color":"#f5f3f7","theme_color":"#7564a8"}
